@@ -44,7 +44,7 @@ experience:
         case: quality-loop
         bullets:
           - 평가 데이터셋·콘텐츠팀 합의 Ground Truth 구축, 수동 검수를 Langfuse Annotation으로 전환
-          - 범용 평가 지표 대신 오류 분석으로 정의한 오류 유형을 LLM-as-a-judge가 판정하게 해 운영 표본을 채점 항목 단위 월 2만~5만 건 검증하고, 일부를 Human Annotation으로 재검수해 judge 기준·Ground Truth에 반영
+          - 오류 분석으로 오류 유형을 정의하고, 이를 판정하는 LLM-as-a-judge 구축. 운영 표본을 채점 항목 단위 월 2만~5만 건 판정하며, 콘텐츠팀 라벨과 비교해 judge의 FNR·FPR을 측정하도록 개선 중
       - title: LLMOps 플랫폼
         case: prompt-cicd-gate
         bullets:
